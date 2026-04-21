@@ -1,6 +1,7 @@
 export const shopConfig = {
   name: "AKI DROP",
   signature: "Powered by Petkovic Solutions",
+  signatureUrl: "https://petkovicsolutions.com/",
   phone: "+381 60 000 0000",
   instagram: "@aki.drop",
   freeShippingThreshold: 9000,

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { CartProvider } from "@/components/cart-provider";
 import { SiteHeader } from "@/components/site-header";
 import { shopConfig } from "@/lib/shop/config";
@@ -24,9 +25,14 @@ export default function RootLayout({
             <div className="mx-auto flex max-w-7xl flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
               <div className="space-y-1">
                 <p>{shopConfig.name} / dropovi koji nestaju brzo.</p>
-                <p className="text-xs font-semibold uppercase tracking-wide text-zinc-500">
+                <Link
+                  href={shopConfig.signatureUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-block text-[10px] font-medium uppercase tracking-[0.18em] text-zinc-500 transition hover:text-zinc-300"
+                >
                   {shopConfig.signature}
-                </p>
+                </Link>
               </div>
               <p>{shopConfig.instagram} / {shopConfig.phone}</p>
             </div>
