@@ -21,8 +21,13 @@ export default function RootLayout({
           <SiteHeader />
           {children}
           <footer className="border-t border-zinc-800 bg-black px-5 py-10 text-sm text-zinc-400">
-            <div className="mx-auto flex max-w-7xl flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-              <p>{shopConfig.name} / dropovi koji nestaju brzo.</p>
+            <div className="mx-auto flex max-w-7xl flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+              <div className="space-y-1">
+                <p>{shopConfig.name} / dropovi koji nestaju brzo.</p>
+                <p className="text-xs font-semibold uppercase tracking-wide text-zinc-500">
+                  {shopConfig.signature}
+                </p>
+              </div>
               <p>{shopConfig.instagram} / {shopConfig.phone}</p>
             </div>
           </footer>
